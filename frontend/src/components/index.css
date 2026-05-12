@@ -1,0 +1,19 @@
+.full{
+  display: flex;
+}
+.footer{
+  background: #000;
+}
+
+
+.form{
+  display: flex;
+  align-content: center;
+
+justify-content: center;
+}
+
+#btn:hover{
+  background-color: gold;
+}
+
